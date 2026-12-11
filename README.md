@@ -49,7 +49,7 @@ python -m unittest discover -s tests -v
 
 - [Documentação oficial do Flet](https://flet.dev/docs/)
 - [Documentação do SQLite em Python](https://docs.python.org/pt-br/3/library/sqlite3.html)
-- Material de aula de Linguagem de Programação III, professor Léo Serrão Barbosa, aulas 04 a 08.
+- Material de aula de Linguagem de Programação III, professor Léo Serrão Barbosa, aulas 04 a 08 e dos slides também.
 
 ## Créditos das fotografias
 
