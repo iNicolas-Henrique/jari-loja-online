@@ -1,6 +1,6 @@
 # Jari Loja Online
 
-Projeto individual da disciplina de Linguagem de Programação III, do curso de ADS do IFAP, campus Laranjal do Jari. O projeto consiste em uma loja online de produtos de informática, utilizando Python, Flet e SQLite.
+Projeto da disciplina de Linguagem de Programação III, do curso de ADS do IFAP, campus Laranjal do Jari. O projeto consiste em uma loja online de produtos de informática, utilizando Python, Flet e SQLite.
 
 ## Funcionamento
 
@@ -11,7 +11,7 @@ Após adicionar um produto ao carrinho, basta conferir a quantidade, escolher um
 ## Formas de pagamento
 
 - Pix: exibição de um QR Code local.
-- Cartão: opção de crédito ou débito, com campos para o nome do titular, número, validade e código de segurança.
+- Cartão: opção de crédito ou débito, com campos para o nome do titular, número, validade e código de segurança, é simulado logo fica só como demonstração e isso vale para os outross.
 - Boleto: apresentação de uma referência do pedido.
 
 Os pagamentos não realizam cobranças. Para testar o cartão, utilize dados fictícios e um dos números informados na tela, como `4242 4242 4242 4242`. Informe uma validade futura e três dígitos no código de segurança. O banco registra apenas a modalidade (crédito ou débito), sem guardar os dados do cartão.
