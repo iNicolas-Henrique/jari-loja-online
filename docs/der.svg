@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="925" viewBox="0 0 760 925" role="img"><title>Diagrama entidade-relacionamento</title><rect width="760" height="925" fill="#fff"/>
+<defs><marker id="seta" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse"><path d="M0 0 L7 3.5 L0 7 Z" fill="#475569"/></marker></defs>
+<text x="380" y="40" font-family="Arial, Liberation Sans, sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="#1e293b">Diagrama entidade-relacionamento</text>
+<rect x="15" y="65" width="340" height="350" rx="4" fill="#fff" stroke="#64748b" stroke-width="1.7"/>
+<rect x="16" y="66" width="338" height="48" fill="#244d69"/>
+<text x="28" y="98" font-family="Arial, Liberation Sans, sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#fff">produtos</text>
+<text x="27" y="140" font-family="Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1e293b">id</text>
+<text x="200" y="140" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1e293b">PK</text>
+<text x="343" y="140" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#334155">INTEGER</text>
+<path d="M25 150 H345" stroke="#e2e8f0"/>
+<text x="27" y="177" font-family="Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1e293b">nome</text>
+<text x="200" y="177" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1e293b"></text>
+<text x="343" y="177" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#334155">TEXT</text>
+<path d="M25 187 H345" stroke="#e2e8f0"/>
+<text x="27" y="214" font-family="Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1e293b">categoria</text>
+<text x="200" y="214" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1e293b"></text>
+<text x="343" y="214" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#334155">TEXT</text>
+<path d="M25 224 H345" stroke="#e2e8f0"/>
+<text x="27" y="251" font-family="Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1e293b">descricao</text>
+<text x="200" y="251" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1e293b"></text>
+<text x="343" y="251" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#334155">TEXT</text>
+<path d="M25 261 H345" stroke="#e2e8f0"/>
+<text x="27" y="288" font-family="Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1e293b">preco</text>
+<text x="200" y="288" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1e293b"></text>
+<text x="343" y="288" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#334155">INTEGER</text>
+<path d="M25 298 H345" stroke="#e2e8f0"/>
+<text x="27" y="325" font-family="Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1e293b">estoque</text>
+<text x="200" y="325" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1e293b"></text>
+<text x="343" y="325" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#334155">INTEGER</text>
+<path d="M25 335 H345" stroke="#e2e8f0"/>
+<text x="27" y="362" font-family="Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1e293b">ativo</text>
+<text x="200" y="362" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1e293b"></text>
+<text x="343" y="362" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#334155">INTEGER</text>
+<path d="M25 372 H345" stroke="#e2e8f0"/>
+<text x="27" y="399" font-family="Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1e293b">foto</text>
+<text x="200" y="399" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1e293b"></text>
+<text x="343" y="399" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#334155">TEXT</text>
+<rect x="405" y="65" width="340" height="350" rx="4" fill="#fff" stroke="#64748b" stroke-width="1.7"/>
+<rect x="406" y="66" width="338" height="48" fill="#244d69"/>
+<text x="418" y="98" font-family="Arial, Liberation Sans, sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#fff">pedidos</text>
+<text x="417" y="140" font-family="Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1e293b">id</text>
+<text x="590" y="140" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1e293b">PK</text>
+<text x="733" y="140" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#334155">INTEGER</text>
+<path d="M415 150 H735" stroke="#e2e8f0"/>
+<text x="417" y="177" font-family="Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1e293b">cliente</text>
+<text x="590" y="177" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1e293b"></text>
+<text x="733" y="177" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#334155">TEXT</text>
+<path d="M415 187 H735" stroke="#e2e8f0"/>
+<text x="417" y="214" font-family="Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1e293b">pagamento</text>
+<text x="590" y="214" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1e293b"></text>
+<text x="733" y="214" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#334155">TEXT</text>
+<path d="M415 224 H735" stroke="#e2e8f0"/>
+<text x="417" y="251" font-family="Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1e293b">data</text>
+<text x="590" y="251" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1e293b"></text>
+<text x="733" y="251" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#334155">TEXT</text>
+<path d="M415 261 H735" stroke="#e2e8f0"/>
+<text x="417" y="288" font-family="Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1e293b">total</text>
+<text x="590" y="288" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1e293b"></text>
+<text x="733" y="288" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#334155">INTEGER</text>
+<path d="M415 298 H735" stroke="#e2e8f0"/>
+<text x="417" y="325" font-family="Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1e293b">referencia</text>
+<text x="590" y="325" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1e293b">UK</text>
+<text x="733" y="325" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#334155">TEXT</text>
+<path d="M415 335 H735" stroke="#e2e8f0"/>
+<text x="417" y="362" font-family="Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1e293b">detalhes</text>
+<text x="590" y="362" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1e293b"></text>
+<text x="733" y="362" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#334155">TEXT</text>
+<path d="M415 372 H735" stroke="#e2e8f0"/>
+<text x="417" y="399" font-family="Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1e293b">situacao</text>
+<text x="590" y="399" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1e293b"></text>
+<text x="733" y="399" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#334155">TEXT</text>
+<rect x="15" y="550" width="340" height="128" rx="4" fill="#fff" stroke="#64748b" stroke-width="1.7"/>
+<rect x="16" y="551" width="338" height="48" fill="#244d69"/>
+<text x="28" y="583" font-family="Arial, Liberation Sans, sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#fff">carrinho</text>
+<text x="27" y="625" font-family="Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1e293b">produto_id</text>
+<text x="200" y="625" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1e293b">PK/FK</text>
+<text x="343" y="625" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#334155">INTEGER</text>
+<path d="M25 635 H345" stroke="#e2e8f0"/>
+<text x="27" y="662" font-family="Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1e293b">quantidade</text>
+<text x="200" y="662" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1e293b"></text>
+<text x="343" y="662" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#334155">INTEGER</text>
+<rect x="405" y="550" width="340" height="276" rx="4" fill="#fff" stroke="#64748b" stroke-width="1.7"/>
+<rect x="406" y="551" width="338" height="48" fill="#244d69"/>
+<text x="418" y="583" font-family="Arial, Liberation Sans, sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#fff">itens_pedido</text>
+<text x="417" y="625" font-family="Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1e293b">id</text>
+<text x="590" y="625" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1e293b">PK</text>
+<text x="733" y="625" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#334155">INTEGER</text>
+<path d="M415 635 H735" stroke="#e2e8f0"/>
+<text x="417" y="662" font-family="Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1e293b">pedido_id</text>
+<text x="590" y="662" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1e293b">FK</text>
+<text x="733" y="662" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#334155">INTEGER</text>
+<path d="M415 672 H735" stroke="#e2e8f0"/>
+<text x="417" y="699" font-family="Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1e293b">produto_id</text>
+<text x="590" y="699" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1e293b">FK</text>
+<text x="733" y="699" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#334155">INTEGER</text>
+<path d="M415 709 H735" stroke="#e2e8f0"/>
+<text x="417" y="736" font-family="Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1e293b">nome</text>
+<text x="590" y="736" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1e293b"></text>
+<text x="733" y="736" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#334155">TEXT</text>
+<path d="M415 746 H735" stroke="#e2e8f0"/>
+<text x="417" y="773" font-family="Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1e293b">preco</text>
+<text x="590" y="773" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1e293b"></text>
+<text x="733" y="773" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#334155">INTEGER</text>
+<path d="M415 783 H735" stroke="#e2e8f0"/>
+<text x="417" y="810" font-family="Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1e293b">quantidade</text>
+<text x="590" y="810" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1e293b"></text>
+<text x="733" y="810" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#334155">INTEGER</text>
+<path d="M80 415 V550" fill="none" stroke="#475569" stroke-width="2"/>
+<path d="M275 415 V486 H450 V550" fill="none" stroke="#475569" stroke-width="2"/>
+<path d="M680 415 V550" fill="none" stroke="#475569" stroke-width="2"/>
+<text x="90" y="444" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#1e293b">1</text>
+<text x="90" y="538" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#1e293b">0..1</text>
+<text x="285" y="444" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#1e293b">1</text>
+<text x="460" y="538" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#1e293b">0..N</text>
+<text x="690" y="444" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#1e293b">1</text>
+<text x="690" y="538" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#1e293b">1..N</text>
+<text x="20" y="864" font-family="Arial, Liberation Sans, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#1e293b">PK: chave primária · FK: chave estrangeira</text>
+<text x="20" y="897" font-family="Arial, Liberation Sans, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#1e293b">UK: chave única · N: muitos</text>
+</svg>

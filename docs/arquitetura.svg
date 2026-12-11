@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="780" viewBox="0 0 700 780" role="img"><title>Arquitetura do aplicativo</title><rect width="700" height="780" fill="#fff"/>
+<defs><marker id="seta" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse"><path d="M0 0 L7 3.5 L0 7 Z" fill="#475569"/></marker></defs>
+<text x="350" y="39" font-family="Arial, Liberation Sans, sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="#1e293b">Arquitetura do aplicativo</text>
+<rect x="220" y="63" width="260" height="50" rx="4" fill="#fff" stroke="#64748b" stroke-width="2"/>
+<text x="350.0" y="98" font-family="Arial, Liberation Sans, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#1e293b">Cliente</text>
+<path d="M350 113 V151" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#seta)"/>
+<rect x="50" y="153" width="600" height="138" rx="4" fill="#fff" stroke="#64748b" stroke-width="2"/>
+<text x="350.0" y="188" font-family="Arial, Liberation Sans, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#1e293b">Interface e lógica — loja.py</text>
+<text x="350.0" y="220" font-family="Arial, Liberation Sans, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#1e293b">Flet / Python · classe Loja</text>
+<text x="350.0" y="248" font-family="Arial, Liberation Sans, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#1e293b">Catálogo, carrinho e pedidos</text>
+<text x="350" y="277" font-family="Arial, Liberation Sans, sans-serif" font-size="23" text-anchor="middle" fill="#1e293b">Pix, cartão e boleto</text>
+<path d="M350 291 V315" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#seta)"/>
+<text x="368" y="310" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1e293b">Operações</text>
+<rect x="50" y="317" width="600" height="79" rx="4" fill="#fff" stroke="#64748b" stroke-width="2"/>
+<text x="350.0" y="352" font-family="Arial, Liberation Sans, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#1e293b">Acesso aos dados — banco.py</text>
+<text x="350.0" y="384" font-family="Arial, Liberation Sans, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#1e293b">Consultas SQL e transações</text>
+<path d="M350 396 V448" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#seta)"/>
+<text x="368" y="430" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1e293b">Leitura e gravação</text>
+<rect x="50" y="450" width="600" height="79" rx="4" fill="#fff" stroke="#64748b" stroke-width="2"/>
+<text x="350.0" y="485" font-family="Arial, Liberation Sans, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#1e293b">SQLite — loja.db</text>
+<text x="350.0" y="517" font-family="Arial, Liberation Sans, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#1e293b">Produtos, carrinho, pedidos e itens</text>
+<path d="M50 209 H24 V580 H350 V610" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#seta)"/>
+<rect x="50" y="612" width="600" height="130" rx="4" fill="#fff" stroke="#64748b" stroke-width="2"/>
+<text x="350.0" y="647" font-family="Arial, Liberation Sans, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#1e293b">Recursos da interface</text>
+<text x="350.0" y="679" font-family="Arial, Liberation Sans, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#1e293b">recursos.py / assets/pix_demo.png</text>
+<text x="350.0" y="707" font-family="Arial, Liberation Sans, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#1e293b">Fotografias: Wikimedia Commons</text>
+</svg>
