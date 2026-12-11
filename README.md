@@ -14,7 +14,7 @@ O usuário pode adicionar produtos ao carrinho, alterar as quantidades, escolher
 - Cartão: crédito ou débito, com preenchimento dos dados do cartão.
 - Boleto: geração de uma referência para o pedido.
 
-Todas as formas de pagamento são demonstrativas, sem cobranças reais. Para testar o cartão, utilize apenas dados fictícios.
+Todas as formas de pagamento são demonstrativas, sem cobranças reais.eu desenvolvi isso com intuito só de demonstrar mesmo.
 
 ## Modelagem do sistema
 
