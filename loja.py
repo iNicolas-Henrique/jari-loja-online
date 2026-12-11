@@ -13,7 +13,7 @@ DESTAQUE = '#245B85'
 CINZA = '#666666'
 BORDA = '#E1E1E1'
 
-# Fotografias ilustrativas do Wikimedia Commons. Créditos no README.
+# Fotografias de exemplo do Wikimedia Commons. Créditos no README.
 BASE_IMAGENS = 'https://thumb.wikimedia.org/wikipedia/commons/thumb/'
 IMAGENS = {'Mouse óptico USB': '5/58/Computerhardware_und_Peripherie_20240203_HOF07048_RAW-Export.png/330px-Computerhardware_und_Peripherie_20240203_HOF07048_RAW-Export.png',
     'Teclado compacto': 'e/e7/TecladoUSB.jpg/330px-TecladoUSB.jpg',
@@ -43,7 +43,7 @@ for nome, original in {
     IMAGENS[nome] = IMAGENS[original]
 
 
-# Os eventos podem chegar juntos; o bloqueio mantém a interface e o carrinho em ordem.
+# Os eventos podem chegar juntos, o bloqueio mantém a interface e o carrinho em ordem.
 def evento(funcao):
     @wraps(funcao)
     def executar(self, *args, **kwargs):
@@ -87,10 +87,10 @@ class Loja:
             ft.Text('Jari Loja Online', color=BRANCO, size=24, weight=ft.FontWeight.BOLD),
         ], spacing=8)
         self.tela = ft.Column([
-            ft.Container(bgcolor='#19364C', padding=ft.Padding.symmetric(horizontal=24, vertical=9),
+            ft.Container(bgcolor='#202020', padding=ft.Padding.symmetric(horizontal=24, vertical=9),
                          content=marca),
             ft.Container(content=self.menu, padding=ft.Padding.symmetric(horizontal=24, vertical=5),
-                         bgcolor=BRANCO, border=ft.Border(bottom=ft.BorderSide(1, BORDA))),
+                         bgcolor='#2B2B2B', border=ft.Border(bottom=ft.BorderSide(1, '#454545'))),
             self.area,
             ft.Container(content=self.aviso, padding=ft.Padding.symmetric(horizontal=24, vertical=6),
                          bgcolor=BRANCO)
@@ -113,13 +113,13 @@ class Loja:
     # Mantém a mesma aparência dos botões, inclusive durante o clique.
     def estilo_botao(self, principal=False, selecionado=False):
         return ft.ButtonStyle(
-            bgcolor={ft.ControlState.DEFAULT: DESTAQUE if principal else ('#E8F0F7' if selecionado else BRANCO),
+            bgcolor={ft.ControlState.DEFAULT: DESTAQUE if principal else ('#555555' if selecionado else '#333333'),
                      ft.ControlState.DISABLED: '#E5E7EB'},
-            color={ft.ControlState.DEFAULT: BRANCO if principal else DESTAQUE,
+            color={ft.ControlState.DEFAULT: BRANCO if principal else '#F5F5F5',
                    ft.ControlState.DISABLED: '#777777'},
-            overlay_color={ft.ControlState.PRESSED: '#779DC0' if principal else '#B8D2E8',
-                           ft.ControlState.HOVERED: '#487FA8' if principal else '#DCE9F4',
-                           ft.ControlState.FOCUSED: '#487FA8' if principal else '#DCE9F4'},
+            overlay_color={ft.ControlState.PRESSED: '#779DC0' if principal else '#707070',
+                           ft.ControlState.HOVERED: '#487FA8' if principal else '#484848',
+                           ft.ControlState.FOCUSED: '#487FA8' if principal else '#484848'},
             animation_duration=150,
             shape=ft.RoundedRectangleBorder(radius=6),
         )
@@ -147,6 +147,7 @@ class Loja:
         self.page.update()
 
     def atualizar_menu(self):
+        # Os cliques do menu anterior deixam de valer quando a tela é atualizada.
         sessao = object()
         self.menu_atual = sessao
         icones = {'Catálogo': ft.Icons.STORE, 'Carrinho': ft.Icons.SHOPPING_CART,
@@ -179,6 +180,7 @@ class Loja:
         destino = aba or self.aba
         if destino not in ('Catálogo', 'Carrinho', 'Meus pedidos'):
             return
+        # Lê o carrinho do banco antes de abrir a próxima tela.
         carrinho_anterior = self.carrinho
         self.carrinho = self.banco.ler_carrinho()
         telas = {'Catálogo': self.catalogo, 'Carrinho': self.tela_carrinho,
@@ -217,6 +219,7 @@ class Loja:
                 if self.so_disponiveis and p['estoque'] == 0:
                     continue
                 produtos.append(p)
+            # A ordenação é feita depois de aplicar os filtros.
             if self.ordem == 'Menor preço':
                 produtos.sort(key=lambda p: p['preco'])
             elif self.ordem == 'Maior preço':
@@ -300,6 +303,7 @@ class Loja:
                                               horizontal_alignment=ft.CrossAxisAlignment.CENTER, tight=True))
 
     def cartao(self, p, sessao):
+        # Considera também as unidades que já estão no carrinho.
         disponivel = p['estoque'] > self.carrinho.get(p['id'], 0)
         botao = self.botao('Adicionar ao carrinho' if disponivel else ('Esgotado' if not p['estoque'] else 'Limite no carrinho'), lambda e: self.adicionar(p['id'], origem=sessao), ativo=disponivel)
         self.botoes_produtos[p['id']] = botao
@@ -366,6 +370,7 @@ class Loja:
         if not self.carrinho:
             return [self.titulo('Carrinho', 'Confira os produtos antes de finalizar.'),
                     self.painel([ft.Text('Seu carrinho está vazio.'), self.botao('Ver catálogo', lambda e: self.navegar('Catálogo'))])]
+        # Cada montagem do carrinho recebe uma nova referência.
         referencia = str(uuid4())
         linhas = []
         total = 0
@@ -441,7 +446,7 @@ class Loja:
         campos_cartao = {}
         avisos_cartao = {}
 
-        # O QR Code é um arquivo local. Não há comunicação com bancos.
+        # O QR Code é um arquivo local. Não há comunicação com bancos mesmo.
         if pagamento == 'Pix':
             imagem = carregar_qr_pix()
             foto = (ft.Image(src=imagem, width=170, height=170, fit=ft.BoxFit.CONTAIN,
@@ -499,6 +504,7 @@ class Loja:
             for campo in campos_cartao.values():
                 campo.value = ''
 
+        # Só mostra os erros durante a edição se o usuário já tentou confirmar.
         def editar_cartao(e):
             with self.bloqueio:
                 if self.pagamento_aberto is tentativa and any(a.visible for a in avisos_cartao.values()):
@@ -508,6 +514,7 @@ class Loja:
         for campo in campos_cartao.values():
             campo.on_change = editar_cartao
 
+        # Mantém o nome ao voltar, mas descarta os dados do cartão.
         def voltar(e):
             with self.bloqueio:
                 if self.pagamento_aberto is not tentativa:
@@ -535,6 +542,7 @@ class Loja:
                     return
                 opcao = modalidade.value if modalidade is not None else ''
                 # O banco confere os itens novamente antes de registrar a venda.
+                # Desabilita os botões enquanto o pedido é registrado.
                 confirmar.disabled = cancelar.disabled = True
                 aviso.value = ''
                 try:
