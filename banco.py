@@ -7,7 +7,7 @@ ARQUIVO = Path(__file__).with_name('loja.db')
 CATEGORIAS = ('Periféricos', 'Armazenamento', 'Acessórios')
 PAGAMENTOS = ('Pix', 'Cartão', 'Boleto')
 MAX_PRECO = 999999900  # Centavos.
-MAX_TOTAL = 2**63 - 1  # Limite de INTEGER no SQLite.
+MAX_TOTAL = 2**63 - 1  # Limite de INTEGER no SQLite,no inicio eu me confudi todo mexendo nisso.
 PRODUTOS = [
     ('Mouse óptico USB', 'Periféricos', 'Mouse com fio para uso diário.', 3990, 15),
     ('Teclado compacto', 'Periféricos', 'Teclado USB de tamanho reduzido.', 7990, 12),
