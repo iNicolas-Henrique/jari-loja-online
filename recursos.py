@@ -8,7 +8,7 @@ QR_PIX = Path(__file__).resolve().parent / 'assets' / 'pix_demo.png'
 
 
 def carregar_qr_pix(arquivo=QR_PIX):
-    # Confere a imagem antes de exibi-la. O pagamento funciona mesmo sem o QR Code.
+    # Confere a imagem antes de exibi-la. O pagamento funciona mesmo sem o QR Code e também por conta de ser um QR code simulado.
     try:
         with Path(arquivo).open('rb') as f:
             dados = f.read(2_000_001)
@@ -25,7 +25,7 @@ def carregar_qr_pix(arquivo=QR_PIX):
         return None
 
 
-# Apenas números de teste são aceitos, pois a loja não realiza cobranças.
+# Apenas números de teste são aceitos, pois a loja não realiza cobranças, pois como eu disse, são simulados.
 def validar_cartao(titular, numero, validade, cvv, hoje=None):
     erros = {}
     if not titular.strip():
